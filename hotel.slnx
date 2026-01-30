@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="hotel/hotel.csproj" />
+  <Project Path="hotel01/hotel01.csproj" Id="9c000a82-f8c4-4a72-b395-e7db816c72eb" />
+</Solution>
